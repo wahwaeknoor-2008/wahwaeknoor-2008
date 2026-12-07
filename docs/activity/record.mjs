@@ -9,7 +9,6 @@ const TAU = Math.PI * 2,
   shortest = (a, b) => Math.atan2(Math.sin(b - a), Math.cos(b - a));
 let all = [],
   days = [],
-  globalStats,
   selected = 0,
   hover = -1,
   mode = "record",
@@ -337,46 +336,71 @@ document.addEventListener("visibilitychange", () => {
   request();
 });
 reduced.addEventListener("change", request);
-async function load() {
-  let data;
-  for (const path of ["/api/activity", "./snapshot.json"]) {
-    try {
-      const r = await fetch(path, { signal: AbortSignal.timeout(6500) });
-      if (!r.ok) continue;
-      const raw = await r.json();
-      if (
-        !Array.isArray(raw.counts) ||
-        !raw.counts.length ||
-        !raw.start ||
-        !raw.counts.every((n) => Number.isSafeInteger(n) && n >= 0)
-      )
-        continue;
-      data = raw;
-      break;
-    } catch {}
-  }
-  if (!data) {
-    by("period").textContent =
-      "Open the calendar on GitHub to see daily contributions.";
-    return;
-  }
+async function readData(path) {
+  const response = await fetch(path, { signal: AbortSignal.timeout(6500) });
+  if (!response.ok) throw Error("Calendar unavailable");
+  const data = await response.json();
+  if (
+    !Array.isArray(data.counts) ||
+    data.counts.length < 365 ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(data.start) ||
+    !data.counts.every((n) => Number.isSafeInteger(n) && n >= 0)
+  )
+    throw Error("Incomplete calendar");
+  return data;
+}
+function applyData(data) {
+  const wasReady = all.length > 0,
+    wasPlaying = playing,
+    oldDate = days[selected]?.iso;
   all = dates(data);
-  globalStats = summary(all);
-  for (const m of [...new Set(all.map((d) => d.month))].reverse())
-    by("month").add(
-      new Option(dateLabel(m + "-01", { month: "long", year: "numeric" }), m),
-    );
   by("fresh").textContent =
     (data.source === "github"
       ? "GitHub activity through "
       : "Saved GitHub activity through ") +
     dateLabel(all.at(-1).iso) +
     ".";
+  const months = [...new Set(all.map((d) => d.month))].reverse();
+  const selectMonth = by("month");
+  selectMonth.replaceChildren(new Option("Full year", ""));
+  for (const m of months)
+    selectMonth.add(
+      new Option(dateLabel(m + "-01", { month: "long", year: "numeric" }), m),
+    );
+  const periodKey = months.includes(month) ? month : "";
+  setRange(periodKey, oldDate || summary(all).peak.iso);
+  playing = wasPlaying;
+  replayText();
   by("poster").hidden = Boolean(context);
   canvas.hidden = !context;
-  setRange("", globalStats.peak.iso);
-  angle = wantedAngle;
-  rise = reduced.matches ? 1 : 0.1;
+  document.querySelector(".desk").inert = false;
+  if (!wasReady) {
+    angle = wantedAngle;
+    rise = reduced.matches ? 1 : 0.1;
+  }
   resized();
+}
+async function load() {
+  const live = readData("/api/activity"),
+    saved = readData("./snapshot.json");
+  try {
+    const first = await Promise.any([live, saved]);
+    applyData(first);
+    const fresh = await live.catch(() => null);
+    if (fresh && fresh !== first) {
+      if (
+        fresh.start !== first.start ||
+        fresh.counts.some((n, i) => first.counts[i] !== n) ||
+        fresh.counts.length !== first.counts.length
+      )
+        applyData(fresh);
+      else if (fresh.source === "github")
+        by("fresh").textContent =
+          "GitHub activity through " + dateLabel(all.at(-1).iso) + ".";
+    }
+  } catch {
+    by("period").textContent =
+      "Open the calendar on GitHub to see daily contributions.";
+  }
 }
 load();

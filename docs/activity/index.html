@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/activity/"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eed0ab"><title>Contribution record — Eknoor Wadhwa</title>
   <meta name="description" content="Play a year of Eknoor Wadhwa’s GitHub contributions as a 3D record. Inspect any day or unfold the record into a calendar.">
   <link rel="icon" href="../images/mark.svg"><link rel="stylesheet" href="record.css"><script type="module" src="record.mjs"></script>
@@ -10,10 +10,11 @@
 <header><a href="../" class="signature" aria-label="Eknoor’s project dial">ew<span>.</span></a><nav><a href="../">Project dial</a><a href="https://github.com/wahwaeknoor-2008">GitHub <span class="external" aria-hidden="true">↗</span></a></nav></header>
 <main>
   <div class="intro"><div><h1>Contribution record<span>.</span></h1><p id="period">A year of GitHub activity, pressed into vinyl.</p></div><div class="totals" id="totals"></div></div>
-  <div class="desk">
+  <div class="desk" inert>
     <section class="deck" aria-label="Contribution visualizer">
       <div class="deck-top"><div class="views" role="group" aria-label="Calendar view"><button id="vinyl" aria-pressed="true">Record</button><button id="grid" aria-pressed="false">Calendar</button></div><label class="monthlabel"><span class="sr">Date range</span><select id="month"><option value="">Full year</option></select></label></div>
-      <div class="sleeve"><canvas id="record" tabindex="0" role="group" aria-label="Interactive 3D contribution calendar" aria-describedby="gesture"></canvas><img id="poster" src="cover-still.svg" alt="The contribution record with daily activity ridges"></div>
+      <div class="sleeve"><canvas id="record" tabindex="0" role="group" aria-label="Interactive 3D contribution calendar" aria-describedby="gesture key-help"></canvas><img id="poster" src="cover-still.svg" alt="The contribution record with daily activity ridges"></div>
+      <span class="sr" id="key-help">Use the arrow keys to change the day. Home and End jump to the ends of the period. Space plays or pauses.</span>
       <div class="deck-foot"><span id="gesture">Drag to spin · Tap a day to inspect</span><button id="reset" type="button">Reset view</button></div>
     </section>
     <section class="inspector" aria-labelledby="date">
