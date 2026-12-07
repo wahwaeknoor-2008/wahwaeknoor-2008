@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183c35">
+<title>Eknoor Wadhwa — Project receiver</title>
+<meta name="description" content="Turn the dial through six projects by Eknoor Wadhwa, a computer science student at the University of Waterloo.">
+<link rel="icon" href="images/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="signature" href="https://github.com/wahwaeknoor-2008" aria-label="Eknoor Wadhwa on GitHub">ew<span>.</span></a><nav aria-label="Profile links"><a href="https://github.com/wahwaeknoor-2008">GitHub <span class="external" aria-hidden="true">↗</span></a><a href="https://eknoorwadhwa.com/">Portfolio <span class="external" aria-hidden="true">↗</span></a></nav></header>
+<main>
+<section class="stage" aria-labelledby="name">
+  <div class="stage-inner">
+    <div class="identity"><p class="kicker"><span class="frequency" aria-hidden="true">▂▆▄▇▃</span> UNIVERSITY OF WATERLOO · CS</p><h1 id="name">Eknoor<br><span>Wadhwa.</span></h1><p class="intro">I build study tools, gesture experiments,<br class="desktop-break"> and the occasional rooftop game.</p></div>
+    <div class="hardware">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="hardware-view"><canvas id="device" tabindex="0" role="group" aria-label="3D project receiver" aria-describedby="operate" hidden></canvas><img id="poster" src="images/aura.webp" alt="A cream desktop receiver with a green screen and an orange project dial"></div>
+      <div class="operate"><span id="operate">Project receiver</span><button id="reset" hidden>Reset view</button></div>
+    </div>
+  </div>
+</section>
+<section class="directory" aria-label="Project dial">
+  <div class="library"><div class="library-heading"><h2>Project dial</h2><button id="motion" class="motion" aria-pressed="true" hidden>Motion on</button></div>
+    <nav id="channels" aria-label="Choose a project">
+      <a href="https://github.com/wahwaeknoor-2008/aura-student-companion">AURA</a><a href="https://github.com/wahwaeknoor-2008/AirTouch">AirTouch</a><a href="https://github.com/wahwaeknoor-2008/AI-Resume-Reviewer">Resumind</a><a href="https://github.com/wahwaeknoor-2008/dumb-iphone">OFFGRID</a><a href="https://github.com/wahwaeknoor-2008/Butt-Bounce">Rooftop Rush</a><a href="https://github.com/wahwaeknoor-2008/Eknoor-s-Portfolio">Portfolio</a>
+    </nav>
+  </div>
+  <article id="project" aria-labelledby="project-name">
+    <div class="readout"><span id="channel-num">01 / 06</span><span class="needle" aria-hidden="true"></span><span id="project-type">Study companion</span></div>
+    <h2 id="project-name">AURA</h2><p id="description">Ask a follow-up when an explanation doesn’t click, then start a focus timer. I built AURA to keep both parts of a study session in one place.</p>
+    <p id="tools">TypeScript · React · FastAPI</p>
+    <div class="links"><a id="live" class="primary" href="https://aura-student-companion.vercel.app/">Open AURA <span class="external" aria-hidden="true">↗</span></a><a id="source" href="https://github.com/wahwaeknoor-2008/aura-student-companion">Source code <span class="external" aria-hidden="true">↗</span></a></div>
+  </article>
+</section>
+<noscript><p class="noscript">Browse all six projects on <a href="https://github.com/wahwaeknoor-2008#readme">my GitHub profile</a>.</p></noscript>
+<p id="announce" class="sr" role="status"></p>
+</main>
+<footer><span>Eknoor Wadhwa · Waterloo, ON</span><a href="mailto:e4wadhwa@uwaterloo.ca">e4wadhwa@uwaterloo.ca <span class="external" aria-hidden="true">↗</span></a></footer>
+</body></html>

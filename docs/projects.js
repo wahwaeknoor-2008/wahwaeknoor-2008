@@ -1,0 +1,80 @@
+const github = "https://github.com/wahwaeknoor-2008/";
+export const projects = [
+  {
+    id: "aura",
+    name: "AURA",
+    type: "Study companion",
+    color: "#bbdf85",
+    ink: "#213a33",
+    description:
+      "Ask a follow-up when an explanation doesn’t click, then start a focus timer. I built AURA to keep both parts of a study session in one place.",
+    tools: "TypeScript · React · FastAPI",
+    repo: "aura-student-companion",
+    live: "https://aura-student-companion.vercel.app/",
+    action: "Open AURA",
+  },
+  {
+    id: "airtouch",
+    name: "AirTouch",
+    type: "Gesture mouse",
+    color: "#9ddbd3",
+    ink: "#143e42",
+    description:
+      "Your index finger steers the pointer. A pinch clicks. AirTouch tracks your hand through a webcam, with a local companion for controlling the mouse on a Mac.",
+    tools: "Python · MediaPipe · OpenCV",
+    repo: "AirTouch",
+    live: "https://air-touch-alpha.vercel.app/",
+    action: "Try hand tracking",
+  },
+  {
+    id: "resumind",
+    name: "Resumind",
+    type: "Résumé editor",
+    color: "#f0b28d",
+    ink: "#4a2b32",
+    description:
+      "Give it a résumé and a job description. Pick a flagged bullet, change the wording, and run the review again to see what improved.",
+    tools: "React · Python · FastAPI",
+    repo: "AI-Resume-Reviewer",
+    live: "https://resumind-jade-ten.vercel.app/",
+    action: "Open Resumind",
+  },
+  {
+    id: "offgrid",
+    name: "OFFGRID",
+    type: "iPhone focus modes",
+    color: "#b1c5ec",
+    ink: "#233447",
+    description:
+      "I wanted my phone to keep Maps and Messages without the apps I open on autopilot. This SwiftUI prototype lets me choose what stays available during a focus session.",
+    tools: "SwiftUI · FamilyControls · ManagedSettings",
+    repo: "dumb-iphone",
+    action: "Explore the prototype",
+  },
+  {
+    id: "rooftop",
+    name: "Rooftop Rush",
+    type: "Game-jam platformer",
+    color: "#edbc61",
+    ink: "#433225",
+    description:
+      "Hold to charge, let go to bounce, and aim for the next roof. Vraj B. Khatri and I built Butt Bounce: Rooftop Rush for the Hack Club Haven game jam and took third place.",
+    tools: "Godot · GDScript",
+    repo: "Butt-Bounce",
+    live: "https://spidervraj.itch.io/butt-bounce-rooftop-rush",
+    action: "Play the game",
+  },
+  {
+    id: "portfolio",
+    name: "Portfolio",
+    type: "Personal website",
+    color: "#d3b5de",
+    ink: "#3a2c43",
+    description:
+      "A home for the projects, game jams, and hardware experiments that don’t fit in a résumé. The particle sculpture can be turned by hand.",
+    tools: "HTML · CSS · JavaScript",
+    repo: "Eknoor-s-Portfolio",
+    live: "https://eknoorwadhwa.com/",
+    action: "Visit my portfolio",
+  },
+].map((project) => ({ ...project, source: github + project.repo }));
