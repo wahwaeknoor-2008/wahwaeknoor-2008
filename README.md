@@ -45,16 +45,15 @@ I've built sites for more than five local businesses, worked on Arduino sensor p
 
 </details>
 
-<details>
-<summary><strong>Contribution activity</strong></summary>
+## Contribution record
 
-<a href="https://github.com/wahwaeknoor-2008?tab=overview">
+<a href="https://eknoor-project-dial.vercel.app/activity/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wahwaeknoor-2008/wahwaeknoor-2008/output/github-contribution-grid-snake-dark.svg">
-    <img width="100%" alt="An animated snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/wahwaeknoor-2008/wahwaeknoor-2008/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket-still">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=still">
+    <source media="(max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket">
+    <img width="100%" src="https://eknoor-project-dial.vercel.app/api/activity?view=cover" alt="My last year on GitHub as a vinyl record. Each ridge is a day. Open the record to spin it and inspect dates.">
   </picture>
 </a>
 
-[Repositories](https://github.com/wahwaeknoor-2008?tab=repositories) · [Recent commits](https://github.com/search?q=author%3Awahwaeknoor-2008&type=commits)
-
-</details>
+[Spin the record](https://eknoor-project-dial.vercel.app/activity/) · [GitHub contribution history](https://github.com/wahwaeknoor-2008?tab=overview)

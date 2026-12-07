@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eed0ab"><title>Contribution record — Eknoor Wadhwa</title>
+  <meta name="description" content="Play a year of Eknoor Wadhwa’s GitHub contributions as a 3D record. Inspect any day or unfold the record into a calendar.">
+  <link rel="icon" href="../images/mark.svg"><link rel="stylesheet" href="record.css"><script type="module" src="record.mjs"></script>
+</head>
+<body>
+<header><a href="../" class="signature" aria-label="Eknoor’s project dial">ew<span>.</span></a><nav><a href="../">Project dial</a><a href="https://github.com/wahwaeknoor-2008">GitHub <span class="external" aria-hidden="true">↗</span></a></nav></header>
+<main>
+  <div class="intro"><div><h1>Contribution record<span>.</span></h1><p id="period">A year of GitHub activity, pressed into vinyl.</p></div><div class="totals" id="totals"></div></div>
+  <div class="desk">
+    <section class="deck" aria-label="Contribution visualizer">
+      <div class="deck-top"><div class="views" role="group" aria-label="Calendar view"><button id="vinyl" aria-pressed="true">Record</button><button id="grid" aria-pressed="false">Calendar</button></div><label class="monthlabel"><span class="sr">Date range</span><select id="month"><option value="">Full year</option></select></label></div>
+      <div class="sleeve"><canvas id="record" tabindex="0" role="group" aria-label="Interactive 3D contribution calendar" aria-describedby="gesture"></canvas><img id="poster" src="cover-still.svg" alt="The contribution record with daily activity ridges"></div>
+      <div class="deck-foot"><span id="gesture">Drag to spin · Tap a day to inspect</span><button id="reset" type="button">Reset view</button></div>
+    </section>
+    <section class="inspector" aria-labelledby="date">
+      <div class="date-nav"><h2 id="date">Selected day</h2><div class="steps"><button aria-label="Previous day" id="prev">←</button><button aria-label="Next day" id="next">→</button></div></div>
+      <div class="count"><strong id="amount">–</strong><span id="unit">contributions</span></div>
+      <label for="scrub" class="sr">Scrub through daily contributions</label><input id="scrub" type="range" min="0" value="0" max="0" step="1"><div class="ends"><span id="first"></span><span id="last"></span></div>
+      <div class="actions"><button id="play" type="button" aria-pressed="false">Replay year</button><button id="peak" type="button">Busiest day</button></div>
+      <a id="daylink" href="https://github.com/wahwaeknoor-2008?tab=overview">View on GitHub <span class="external" aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+  <div class="notes"><p id="legend">Each sector is a week. The seven grooves run from Sunday inside to Saturday outside. Taller ridges mean more contributions.</p><span id="fresh"></span></div>
+  <details><summary>Browse dates as a list</summary><div class="table-scroll"><table><caption class="sr">Daily GitHub contributions in the selected period</caption><thead><tr><th scope="col">Date</th><th scope="col">Contributions</th></tr></thead><tbody id="rows"></tbody></table></div></details>
+  <noscript><p><a href="https://github.com/wahwaeknoor-2008?tab=overview">View the full contribution calendar on GitHub</a>.</p></noscript>
+  <span class="sr" id="announcement" role="status"></span>
+</main>
+</body></html>
