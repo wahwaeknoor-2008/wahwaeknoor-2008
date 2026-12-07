@@ -1,9 +1,12 @@
+import { connectToHome } from "./embed.mjs";
 import { dates, dateLabel, countLabel, summary, owner } from "./data.mjs";
 import { buildScene, draw, hitTest, width, height } from "./scene.mjs";
 
 const by = (id) => document.getElementById(id),
   canvas = by("record"),
   context = canvas.getContext("2d");
+let homeReducesMotion = false;
+const reduceMotion = () => homeReducesMotion || reduced.matches;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const TAU = Math.PI * 2,
   shortest = (a, b) => Math.atan2(Math.sin(b - a), Math.cos(b - a));
@@ -46,7 +49,7 @@ function paint(now) {
   lastTime = now;
   if (
     playing &&
-    now - replayStep > (reduced.matches ? 240 : month ? 340 : 66)
+    now - replayStep > (reduceMotion() ? 240 : month ? 340 : 66)
   ) {
     replayStep = now;
     if (selected === days.length - 1) {
@@ -55,7 +58,7 @@ function paint(now) {
     } else
       select(selected + 1, { align: true, announce: false, refresh: false });
   }
-  const ease = reduced.matches ? 1 : 1 - Math.exp(-dt / 105),
+  const ease = reduceMotion() ? 1 : 1 - Math.exp(-dt / 105),
     goal = mode === "grid" ? 1 : 0;
   angle += shortest(angle, wantedAngle) * ease;
   unfold += (goal - unfold) * ease;
@@ -72,7 +75,7 @@ function paint(now) {
     cursor(next) {
       movingCursor = Boolean(
         cursor &&
-        !reduced.matches &&
+        !reduceMotion() &&
         next.some((v, i) => Math.abs(v - cursor[i]) > 0.001),
       );
       cursor = movingCursor
@@ -94,7 +97,7 @@ function paint(now) {
   }
   if (
     playing ||
-    (movingCursor && !reduced.matches) ||
+    (movingCursor && !reduceMotion()) ||
     unfold !== goal ||
     rise !== 1 ||
     Math.abs(shortest(angle, wantedAngle)) > 0.001
@@ -376,7 +379,7 @@ function applyData(data) {
   document.querySelector(".desk").inert = false;
   if (!wasReady) {
     angle = wantedAngle;
-    rise = reduced.matches ? 1 : 0.1;
+    rise = reduceMotion() ? 1 : 0.1;
   }
   resized();
 }
@@ -403,4 +406,8 @@ async function load() {
       "Open the calendar on GitHub to see daily contributions.";
   }
 }
+connectToHome(paused => {
+  homeReducesMotion=paused;
+  request();
+});
 load();

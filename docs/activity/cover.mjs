@@ -166,17 +166,17 @@ export function cover(snapshot, { mobile = false, still = false } = {}) {
     type(
       left,
       h - 22,
-      "EXPLORE THE RECORD",
+      "SEE DAILY COUNTS",
       mobile ? 17 : 14,
       green,
       650,
       true,
     ) +
     '<path d="M' +
-    (left + (mobile ? 204 : 173)) +
+    (left + (mobile ? 184 : 150)) +
     " " +
-    (h - 23) +
-    'l10-10m-9 0h9v9" fill="none" stroke="' +
+    (h - 32) +
+    'v11m-5-5 5 5 5-5" fill="none" stroke="' +
     green +
     '" stroke-width="2"/>' +
     (mobile

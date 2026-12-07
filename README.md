@@ -9,7 +9,7 @@
 
 I'm **Eknoor**, a Computer Science co-op student at the University of Waterloo. I built a mouse you steer with your hand, a study companion that talks through homework, and an iPhone app for the days I keep opening the wrong thing. I'm looking for a **May–August 2027 co-op**.
 
-[Turn the 3D project dial](https://eknoor-project-dial.vercel.app/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
+[GitHub activity](#contribution-record) · [Turn the 3D project dial](https://eknoor-project-dial.vercel.app/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
 
 ## Pick a project
 
@@ -47,13 +47,189 @@ I've built sites for more than five local businesses, worked on Arduino sensor p
 
 ## Contribution record
 
-<a href="https://eknoor-project-dial.vercel.app/activity/">
+<a href="#daily-contributions">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket-still">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=still">
-    <source media="(max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket">
-    <img width="100%" src="https://eknoor-project-dial.vercel.app/api/activity?view=cover" alt="My last year on GitHub as a vinyl record. Each ridge is a day. Open the record to spin it and inspect dates.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket-still&amp;v=2">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=still&amp;v=2">
+    <source media="(max-width: 600px)" srcset="https://eknoor-project-dial.vercel.app/api/activity?view=pocket&amp;v=2">
+    <img width="100%" src="https://eknoor-project-dial.vercel.app/api/activity?view=cover&amp;v=2" alt="My last year on GitHub as a vinyl record. Each ridge is a day. Daily counts appear below.">
   </picture>
 </a>
 
-[Spin the record](https://eknoor-project-dial.vercel.app/activity/) · [GitHub contribution history](https://github.com/wahwaeknoor-2008?tab=overview)
+### Daily contributions
+
+<!-- contribution-days:start -->
+
+**170 contributions** from Dec 7, 2025 through Dec 7, 2026.
+
+Expand a month to see every day. The bold number is the date and the number below it is the contribution count.
+
+<details open>
+<summary><strong>December 2026</strong> · 45 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   | **1**<br>0 | **2**<br>0 | **3**<br>21 | **4**<br>8 | **5**<br>5 |
+| **6**<br>3 | **7**<br>8 |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>November 2026</strong> · 92 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **1**<br>2 | **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>3 | **6**<br>0 | **7**<br>0 |
+| **8**<br>4 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>1 | **14**<br>50 |
+| **15**<br>0 | **16**<br>12 | **17**<br>5 | **18**<br>7 | **19**<br>0 | **20**<br>0 | **21**<br>3 |
+| **22**<br>1 | **23**<br>2 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>2 |
+| **29**<br>0 | **30**<br>0 |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>October 2026</strong> · 29 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   |   | **1**<br>0 | **2**<br>0 | **3**<br>0 |
+| **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 |
+| **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 |
+| **18**<br>0 | **19**<br>0 | **20**<br>16 | **21**<br>1 | **22**<br>2 | **23**<br>0 | **24**<br>0 |
+| **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 | **31**<br>10 |
+
+</details>
+
+<details>
+<summary><strong>September 2026</strong> · 4 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   | **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>0 |
+| **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 |
+| **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 |
+| **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>4 | **24**<br>0 | **25**<br>0 | **26**<br>0 |
+| **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>August 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   |   |   |   | **1**<br>0 |
+| **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 |
+| **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 |
+| **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 | **21**<br>0 | **22**<br>0 |
+| **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 |
+| **30**<br>0 | **31**<br>0 |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>July 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   | **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 |
+| **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 |
+| **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 |
+| **19**<br>0 | **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 |
+| **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 | **31**<br>0 |   |
+
+</details>
+
+<details>
+<summary><strong>June 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   | **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>0 | **6**<br>0 |
+| **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 |
+| **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 |
+| **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 |
+| **28**<br>0 | **29**<br>0 | **30**<br>0 |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>May 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   |   |   | **1**<br>0 | **2**<br>0 |
+| **3**<br>0 | **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 |
+| **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 |
+| **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>0 |
+| **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 |
+| **31**<br>0 |   |   |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>April 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   | **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 |
+| **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 |
+| **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 |
+| **19**<br>0 | **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 |
+| **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 |   |   |
+
+</details>
+
+<details>
+<summary><strong>March 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 |
+| **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 |
+| **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 | **21**<br>0 |
+| **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 |
+| **29**<br>0 | **30**<br>0 | **31**<br>0 |   |   |   |   |
+
+</details>
+
+<details>
+<summary><strong>February 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **1**<br>0 | **2**<br>0 | **3**<br>0 | **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 |
+| **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 |
+| **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 | **21**<br>0 |
+| **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 |
+
+</details>
+
+<details>
+<summary><strong>January 2026</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|   |   |   |   | **1**<br>0 | **2**<br>0 | **3**<br>0 |
+| **4**<br>0 | **5**<br>0 | **6**<br>0 | **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 |
+| **11**<br>0 | **12**<br>0 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 |
+| **18**<br>0 | **19**<br>0 | **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 |
+| **25**<br>0 | **26**<br>0 | **27**<br>0 | **28**<br>0 | **29**<br>0 | **30**<br>0 | **31**<br>0 |
+
+</details>
+
+<details>
+<summary><strong>December 2025</strong> · 0 contributions</summary>
+
+| Su | Mo | Tu | We | Th | Fr | Sa |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **7**<br>0 | **8**<br>0 | **9**<br>0 | **10**<br>0 | **11**<br>0 | **12**<br>0 | **13**<br>0 |
+| **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>0 | **18**<br>0 | **19**<br>0 | **20**<br>0 |
+| **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 | **27**<br>0 |
+| **28**<br>0 | **29**<br>0 | **30**<br>0 | **31**<br>0 |   |   |   |
+
+</details>
+
+<!-- contribution-days:end -->
+
+[Play the 3D record on my homepage](https://eknoor-project-dial.vercel.app/#activity)

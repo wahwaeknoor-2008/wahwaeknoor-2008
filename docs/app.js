@@ -63,7 +63,7 @@ function updateMotion() {
 }
 function fromLocation() {
   const n = projects.findIndex((p) => "#" + p.id === location.hash);
-  return n < 0 ? 0 : n;
+  return n < 0 ? (location.hash === "#activity" ? index : 0) : n;
 }
 function choose(n, changeLocation = true) {
   const previous = index;

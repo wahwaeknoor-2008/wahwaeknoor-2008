@@ -472,3 +472,7 @@ html[data-motion="off"] *:before {
 .external {
   font-family: "DejaVu Sans", Arial, sans-serif;
 }
+
+.home-activity { max-width: 1230px; margin: 0 auto 38px; padding-inline: clamp(22px,5vw,72px); scroll-margin-top: 16px; }
+.home-activity h2 { margin: 0 0 10px; font: 700 clamp(34px,4vw,54px)/1 Barlow,sans-serif; }
+.home-activity iframe { display:block; width:100%; border:0; border-radius:8px; background:#f3eee3; }
