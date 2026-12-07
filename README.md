@@ -1,4 +1,4 @@
-<a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/">
+<a href="https://eknoor-project-dial.vercel.app/">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/receiver-cover-mobile-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/receiver-cover-still.webp">
@@ -9,19 +9,19 @@
 
 I'm **Eknoor**, a Computer Science co-op student at the University of Waterloo. I built a mouse you steer with your hand, a study companion that talks through homework, and an iPhone app for the days I keep opening the wrong thing. I'm looking for a **May–August 2027 co-op**.
 
-[Turn the 3D project dial](https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
+[Turn the 3D project dial](https://eknoor-project-dial.vercel.app/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
 
 ## Pick a project
 
 Each label opens its channel on the receiver. Click the orange dial to change projects, or drag the case to turn it around.
 
 <div align="center">
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#aura"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-aura-still.webp"><img src="./assets/channel-aura.svg" width="386" alt="AURA — study companion"></picture></a>
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#airtouch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-airtouch-still.webp"><img src="./assets/channel-airtouch.svg" width="386" alt="AirTouch — gesture mouse"></picture></a>
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#resumind"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-resumind-still.webp"><img src="./assets/channel-resumind.svg" width="386" alt="Resumind — résumé editor"></picture></a>
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#offgrid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-offgrid-still.webp"><img src="./assets/channel-offgrid.svg" width="386" alt="OFFGRID — iPhone focus modes"></picture></a>
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#rooftop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-rooftop-still.webp"><img src="./assets/channel-rooftop.svg" width="386" alt="Rooftop Rush — game-jam platformer"></picture></a>
-  <a href="https://wahwaeknoor-2008.github.io/wahwaeknoor-2008/#portfolio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-portfolio-still.webp"><img src="./assets/channel-portfolio.svg" width="386" alt="Portfolio — personal website"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#aura"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-aura-still.webp"><img src="./assets/channel-aura.svg" width="386" alt="AURA — study companion"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#airtouch"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-airtouch-still.webp"><img src="./assets/channel-airtouch.svg" width="386" alt="AirTouch — gesture mouse"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#resumind"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-resumind-still.webp"><img src="./assets/channel-resumind.svg" width="386" alt="Resumind — résumé editor"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#offgrid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-offgrid-still.webp"><img src="./assets/channel-offgrid.svg" width="386" alt="OFFGRID — iPhone focus modes"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#rooftop"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-rooftop-still.webp"><img src="./assets/channel-rooftop.svg" width="386" alt="Rooftop Rush — game-jam platformer"></picture></a>
+  <a href="https://eknoor-project-dial.vercel.app/#portfolio"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/channel-portfolio-still.webp"><img src="./assets/channel-portfolio.svg" width="386" alt="Portfolio — personal website"></picture></a>
 </div>
 
 <details>
