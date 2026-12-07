@@ -1,104 +1,121 @@
-<!--
-  Eknoor Wadhwa — GitHub profile README
-  Theme: navy / cream / golden yellow
--->
-
+<!-- Eknoor Wadhwa · Animated developer profile -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:17233C,55:243B5A,100:FFD45A&text=Eknoor%20Wadhwa&fontColor=FFF8E8&fontSize=48&fontAlignY=38&desc=Computer%20Science%20%40%20University%20of%20Waterloo&descAlignY=60&descSize=17" width="100%" alt="Eknoor Wadhwa — Computer Science at the University of Waterloo" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="Eknoor Wadhwa — Computer Science at the University of Waterloo. Open to Spring 2027 co-op opportunities."/>
 </div>
 
 <div align="center">
-  <a href="https://eknoorwadhwa.com"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20website-FFD45A?style=for-the-badge&labelColor=17233C" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/eknoor-wadhwa-a18661363"><img src="https://img.shields.io/badge/LinkedIn-Connect-17233C?style=for-the-badge&logo=linkedin&logoColor=FFD45A" alt="LinkedIn" /></a>
-  <a href="mailto:e4wadhwa@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-Say%20hello-17233C?style=for-the-badge&logo=gmail&logoColor=FFD45A" alt="Email" /></a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-FFD45A?style=for-the-badge&labelColor=17233C)](https://eknoorwadhwa.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-17233C?style=for-the-badge&logo=linkedin&logoColor=FFD45A)](https://www.linkedin.com/in/eknoor-wadhwa-a18661363)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-17233C?style=for-the-badge&logo=gmail&logoColor=FFD45A)](mailto:e4wadhwa@uwaterloo.ca)
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=17&duration=2700&pause=1200&color=BE9130&center=true&vCenter=true&width=640&lines=Building+software+that+solves+real+problems.;Exploring+AI+and+human-computer+interaction.;From+an+idea+to+a+working+prototype." alt="Building software that solves real problems. Exploring AI and human-computer interaction." />
+
 </div>
 
-<br/>
+## 01 / About me
+
+I'm a first-year **Computer Science co-op student at the University of Waterloo**. I enjoy experimenting with software, AI, computer vision and hardware, and turning ideas into products that people can actually use.
+
+I also run a freelance web design service, have built websites for more than five local businesses, and enjoy collaborating with other builders at hackathons.
+
+| Education | Current focus | Availability |
+| :--- | :--- | :--- |
+| BCS, University of Waterloo | Full-stack software, AI and HCI | May–August 2027 |
+
+## 02 / Project universe
+
+Click a card to explore its repository, documentation and implementation.
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&duration=2800&pause=900&color=FFD45A&center=true&vCenter=true&width=650&lines=I+love+turning+ideas+into+working+projects.;Building+with+software%2C+AI%2C+and+hardware.;Always+learning.+Always+building." alt="Animated introduction" />
+  <a href="https://github.com/wahwaeknoor-2008/aura-student-companion"><img src="./assets/project-aura.svg" width="49%" alt="AURA — student companion. Explore source code."/></a>
+  <a href="https://github.com/wahwaeknoor-2008/AirTouch"><img src="./assets/project-airtouch.svg" width="49%" alt="AirTouch — gesture-controlled mouse. Explore source code."/></a>
+  <a href="https://github.com/wahwaeknoor-2008/AI-Resume-Reviewer"><img src="./assets/project-resumind.svg" width="49%" alt="Resumind — resume review studio. Explore source code."/></a>
+  <a href="https://github.com/wahwaeknoor-2008/dumb-iphone"><img src="./assets/project-offgrid.svg" width="49%" alt="OFFGRID — focus-first iOS prototype. Explore source code."/></a>
+  <a href="https://github.com/wahwaeknoor-2008/Butt-Bounce"><img src="./assets/project-bounce.svg" width="49%" alt="Butt Bounce Rooftop Rush — third place game jam project. Explore source code."/></a>
+  <a href="https://eknoorwadhwa.com"><img src="./assets/project-portfolio.svg" width="49%" alt="Visit my personal portfolio."/></a>
 </div>
-
----
-
-## 👋 A little about me
-
-I'm a first-year **Computer Science student at the University of Waterloo** who enjoys learning by building. I like exploring how software, AI, and hardware can come together to solve real problems.
-
-- Currently building **WATpass**, an NFC-based student pass concept.
--  Exploring software development, AI, mobile apps, and hardware projects.
--  I enjoy taking an idea from a rough concept to something people can actually try.
--  Always happy to connect with other students, developers, and builders.
-
-##  Tools I work with
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,react,fastapi,git,github,arduino,androidstudio,godot&perline=6" alt="Technology icons" />
+
+**Try the projects:** [AURA](https://aura-student-companion.vercel.app/) · [Resumind](https://resumind-jade-ten.vercel.app/) · [Play Rooftop Rush](https://spidervraj.itch.io/butt-bounce-rooftop-rush) · [Portfolio](https://eknoorwadhwa.com)
+
 </div>
 
-##  Featured projects
+<details>
+<summary><strong>Expand project notes, technologies and more experiments</strong></summary>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3> Resumind — AI Resume Reviewer</h3>
-      <p>An AI-powered tool that reviews résumés and provides feedback.</p>
-      <p><a href="https://resumind-jade-ten.vercel.app/">Live demo</a> · <a href="https://github.com/wahwaeknoor-2008/AI-Resume-Reviewer">Source code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3> AURA — Student Companion</h3>
-      <p>A student-focused mobile app with a chat interface, built with React Native and a FastAPI backend.</p>
-      <p><a href="https://github.com/wahwaeknoor-2008/aura-student-companion">Source code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3> WATpass — NFC Student Pass</h3>
-      <p>An NFC-based student pass concept exploring mobile credentials and secure credential storage.</p>
-      <p><a href="https://github.com/wahwaeknoor-2008">Explore my repositories</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3> Butt Bounce: Rooftop Rush</h3>
-      <p>A game made with Godot with Vraj B. Khatri for the Hack Club Haven game jam, based on the theme “Bounce Back”.</p>
-      <p>🥉 <strong>3rd place</strong> · <a href="https://spidervraj.itch.io/butt-bounce-rooftop-rush">Play the game</a> · <a href="https://github.com/wahwaeknoor-2008/Butt-Bounce">Open-source code</a></p>
-    </td>
-  </tr>
-</table>
+### AURA — Student Companion
+A student workspace for academic planning, focus sessions, daily habits, study insights and conversational study assistance. The current project includes a web frontend and FastAPI backend, with optional cloud accounts and synchronization.
 
-## 🏆 A recent highlight
+### AirTouch — Gesture-controlled mouse
+A computer vision project that translates webcam-tracked hand gestures into mouse movements, clicks, scrolling and dragging. Includes a desktop app and an optional local Python companion for controlling a Mac from the web interface. See the repository for setup and gesture instructions.
 
-**🥉 3rd Place — Hack Club Haven Game Jam**
+### Resumind — Resume Review Studio
+An interactive résumé analysis and revision tool with document parsing, evidence-based findings, job-description matching and a rewrite-and-recheck workflow. Built with React, Python and FastAPI.
 
-My first game jam! Teamed up with Vraj B. Khatri, built and presented a Godot game around the “Bounce Back” theme, and open-sourced the project. We received third place at the event.
+### OFFGRID — Dumb iPhone
+A SwiftUI prototype that uses Apple's Screen Time APIs to help reduce distractions. Real-device app shielding depends on the Family Controls capability and entitlement; this is an ongoing prototype.
 
----
+### Butt Bounce: Rooftop Rush
+A Godot game built with Vraj B. Khatri for the Hack Club Haven game jam around the theme “Bounce Back.” Our team placed third.
 
-## ⚡ GitHub activity tracker
+### WATpass — NFC Student Pass
+An experimental Android credential-management concept using NFC, Android Keystore and FastAPI. Also exploring Arduino-based sensor projects and practical hardware-software integration.
 
-A live snapshot of what I'm building and contributing to. The contribution map refreshes through GitHub Actions.
+</details>
+
+## 03 / Technology stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,react,fastapi,nodejs,git,github,arduino,androidstudio,swift,godot&perline=7" alt="Python, C++, JavaScript, HTML, CSS, React, FastAPI, Node.js, Git, GitHub, Arduino, Android Studio, Swift and Godot" />
+</div>
+
+<details>
+<summary><strong>Explore my technical interests</strong></summary>
+
+| Area | Tools and interests |
+| :--- | :--- |
+| Programming | Python, C++, JavaScript, Racket, Java |
+| Web & mobile | React, React Native, Vite, SwiftUI, Android |
+| Backend | FastAPI, REST APIs, testing, debugging |
+| AI & computer vision | Generative AI, hand tracking, MediaPipe |
+| Hardware | Arduino, sensors, NFC, Android Keystore |
+| Development | Git, GitHub, Godot |
+
+</details>
+
+## 04 / Milestones
+
+| Achievement | Details |
+| :--- | :--- |
+| Third place — Hack Club Haven Game Jam | Built and published a Godot game with a teammate. |
+| OpenAI Gameathon — Berkeley × Waterloo | Participated in a collaborative game-building event. |
+| President's Scholarship of Distinction | University of Waterloo |
+| Freelance web development | Built and maintained websites for 5+ local businesses. |
+
+## 05 / Contribution activity
 
 <div align="center">
   <a href="https://github.com/wahwaeknoor-2008?tab=overview">
-    <img src="https://raw.githubusercontent.com/wahwaeknoor-2008/wahwaeknoor-2008/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution activity map" width="100%" />
+    <img src="https://raw.githubusercontent.com/wahwaeknoor-2008/wahwaeknoor-2008/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution activity map"/>
   </a>
 </div>
 
 <div align="center">
 
-| **Explore my activity** | **Open tracker** |
-|:--|:--|
-| [All contributions](https://github.com/wahwaeknoor-2008?tab=overview) | [Contribution history](https://github.com/wahwaeknoor-2008/graphs/contributors) |
-| [Recent commits](https://github.com/search?q=author%3Awahwaeknoor-2008&type=commits) | [All repositories](https://github.com/wahwaeknoor-2008?tab=repositories) |
-| [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Awahwaeknoor-2008) | [Issues](https://github.com/issues?q=is%3Aissue+author%3Awahwaeknoor-2008) |
+[Repositories](https://github.com/wahwaeknoor-2008?tab=repositories) · [Contribution history](https://github.com/wahwaeknoor-2008?tab=overview) · [Recent commits](https://github.com/search?q=author%3Awahwaeknoor-2008&type=commits) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Awahwaeknoor-2008)
 
 </div>
-
-**Jump into a project:** [Resumind commits](https://github.com/wahwaeknoor-2008/AI-Resume-Reviewer/commits/main/) · [AURA commits](https://github.com/wahwaeknoor-2008/aura-student-companion/commits/main/) · [Butt Bounce commits](https://github.com/wahwaeknoor-2008/Butt-Bounce/commits/main/)
 
 ---
 
 <div align="center">
-  <strong>Thanks for stopping by!</strong><br/>
-  <sub>Have an idea, want to collaborate, or just want to talk tech? <a href="mailto:e4wadhwa@uwaterloo.ca">Send me a message.</a></sub><br/><br/>
-  <a href="https://eknoorwadhwa.com">eknoorwadhwa.com</a>
+
+**Always learning. Always building.**
+
+I'm open to Spring 2027 co-op opportunities, collaboration and conversations about technology.
+
+[Visit my portfolio](https://eknoorwadhwa.com) · [Connect on LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Get in touch](mailto:e4wadhwa@uwaterloo.ca)
+
 </div>
