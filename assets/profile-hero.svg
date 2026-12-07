@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-label="Eknoor Wadhwa developer portfolio">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10192e"/><stop offset="1" stop-color="#080e1c"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff2b5"/><stop offset=".45" stop-color="#ffd45a"/><stop offset="1" stop-color="#c37b23"/></linearGradient>
+<linearGradient id="face" x2="1" y2="1"><stop stop-color="#2c567c"/><stop offset="1" stop-color="#14233d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#4ba7e9" stop-opacity=".23"/><stop offset="1" stop-color="#4ba7e9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#7899c5" stroke-opacity=".08"/></pattern>
+</defs>
+<style>
+.float{animation:float 5s ease-in-out infinite;transform-origin:760px 170px}.orbit{animation:orbit 12s linear infinite;transform-origin:760px 171px}.pulse{animation:pulse 3s ease-in-out infinite}.scan{animation:scan 5s ease-in-out infinite}.star{animation:pulse 4s ease-in-out infinite}.s2{animation-delay:-1.5s}.s3{animation-delay:-2.5s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}@keyframes scan{0%,100%{transform:translateY(0);opacity:.15}50%{transform:translateY(110px);opacity:.7}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="998" height="348" rx="25" fill="url(#bg)" stroke="#344663"/>
+<rect x="2" y="2" width="996" height="346" rx="24" fill="url(#grid)"/>
+<circle cx="760" cy="170" r="210" fill="url(#glow)"/>
+<g fill="#ffd45a"><circle class="star" cx="605" cy="55" r="2"/><circle class="star s2" cx="929" cy="67" r="3"/><circle class="star s3" cx="907" cy="280" r="2"/><circle class="star s2" cx="580" cy="280" r="2"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="36" y="29" width="200" height="28" rx="14" fill="#192a42" stroke="#3b526d"/><circle class="pulse" cx="52" cy="43" r="4" fill="#83e7c3"/><text x="64" y="47" fill="#a9c4d9" font-size="11" font-weight="bold" letter-spacing="1">DEVELOPER / BUILDER</text>
+<text x="38" y="124" font-size="49" fill="#f7f5ed" font-weight="bold">Eknoor</text><text x="38" y="180" font-size="57" fill="url(#gold)" font-weight="bold">Wadhwa.</text>
+<text x="40" y="215" font-size="19" fill="#d0deee">Computer Science · University of Waterloo</text>
+<text x="40" y="245" font-size="14" fill="#9fb2cd">Software / AI / human-computer interaction</text>
+<rect x="40" y="274" width="265" height="35" rx="8" fill="#243746" stroke="#537965"/><circle class="pulse" cx="56" cy="291" r="4" fill="#83e7c3"/><text x="68" y="295" fill="#c8f1df" font-size="13" font-weight="bold">OPEN TO SPRING 2027 CO-OP</text>
+</g>
+<g fill="none" stroke="#648eb7" stroke-width="1"><circle cx="760" cy="171" r="132" stroke-dasharray="3 8" opacity=".55"/><ellipse cx="760" cy="171" rx="184" ry="72" transform="rotate(-26 760 171)" opacity=".45"/><ellipse cx="760" cy="171" rx="175" ry="77" transform="rotate(35 760 171)" opacity=".35"/></g>
+<g class="orbit"><circle cx="760" cy="39" r="5" fill="#ffd45a"/><circle cx="760" cy="303" r="4" fill="#7dd3fc"/><circle cx="892" cy="171" r="3" fill="#b3a0ff"/></g>
+<g class="float">
+<path d="M760 72L852 124L760 177L668 124Z" fill="url(#gold)" stroke="#fff0af" stroke-width="1.3"/>
+<path d="M668 124L760 177V277L668 224Z" fill="#253d5d" stroke="#6685a9" stroke-width="1.3"/>
+<path d="M760 177L852 124V224L760 277Z" fill="url(#face)" stroke="#6685a9" stroke-width="1.3"/>
+<path d="M760 94L815 125L760 156L705 125Z" fill="#fff5cd" opacity=".28" stroke="#fff4c1"/>
+<path d="M693 169L730 190M693 182L730 203M693 195L720 210" stroke="#8fc4ed" stroke-width="3" stroke-linecap="round"/>
+<path d="M789 193L825 172M789 206L825 185M789 219L810 207" stroke="#ffda75" stroke-width="3" stroke-linecap="round"/>
+<path d="M680 132L760 178L840 132" stroke="#fbe5a5" fill="none" opacity=".7"/>
+</g>
+<g font-family="monospace" font-size="12" font-weight="bold">
+<g><rect x="560" y="85" width="86" height="30" rx="7" fill="#15283e" stroke="#4c7596"/><text x="575" y="104" fill="#a6dafa">AI / ML</text></g>
+<g><rect x="868" y="119" width="94" height="30" rx="7" fill="#15283e" stroke="#4c7596"/><text x="880" y="138" fill="#a6dafa">VISION</text></g>
+<g><rect x="567" y="238" width="89" height="30" rx="7" fill="#15283e" stroke="#4c7596"/><text x="580" y="257" fill="#ffd45a">NFC</text></g>
+<g><rect x="856" y="245" width="103" height="30" rx="7" fill="#15283e" stroke="#4c7596"/><text x="870" y="264" fill="#ffd45a">FULLSTACK</text></g>
+</g>
+<path class="scan" d="M670 116H850" stroke="#a1e6ff" opacity=".4"/>
+<text x="960" y="328" fill="#7388a3" font-family="monospace" font-size="10" text-anchor="end">BUILD · TEST · ITERATE</text>
+</svg>
