@@ -11,6 +11,12 @@ I'm **Eknoor**, a Computer Science co-op student at the University of Waterloo. 
 
 [GitHub activity](#contribution-record) · [Turn the 3D project dial](https://eknoor-project-dial.vercel.app/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
 
+## DevDeck · ESP32 desk monitor
+
+I wired two OLED screens to one ESP32 so I can check my Mac’s CPU, memory and network traffic without switching windows. A Python script sends readings over USB once a second. The C++ firmware drives each screen on its own I2C bus.
+
+[Build DevDeck and get the source](https://github.com/wahwaeknoor-2008/wahwaeknoor-2008/tree/main/DevDeck) · [See the design](https://eknoorwadhwa.com/projects/devdeck.html)
+
 ## Pick a project
 
 Each label opens its channel on the receiver. Click the orange dial to change projects, or drag the case to turn it around.
