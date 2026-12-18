@@ -2,9 +2,9 @@
 
 I wanted to check what my Mac was doing without leaving my editor. I built a USB dashboard with a classic ESP32 and two 0.96-inch OLEDs. The left screen shows CPU and memory usage. The right shows incoming and outgoing network traffic. Both show local time.
 
-![CAD render of the proposed stand with sample readings on both screens](stand.webp)
+![DevDeck displaying CPU, memory and network traffic on two OLED screens beside my MacBook](../assets/devdeck/devdeck-displays.webp)
 
-*The render shows a printable stand design. I tested the electronics on a breadboard with a MacBook. The stand has not been physically fit-tested.*
+*Both screens running at 03:52. The left shows 1% CPU and 59% memory usage. The right shows 5 KiB/s coming in and 2 KiB/s going out.*
 
 ## What runs where
 
@@ -36,6 +36,11 @@ Use a classic ESP32 development board, a USB data cable, jumper wires and one or
 
 Power the ESP32 through its USB port only. An optional normally open button between GPIO27 and GND swaps the views or switches pages with one screen.
 
+| USB connection | Shared power rails |
+| --- | --- |
+| ![Side view of the USB cable, ESP32 and OLED modules](../assets/devdeck/devdeck-prototype.webp) | ![Overhead view showing the shared breadboard rails and jumper wires](../assets/devdeck/devdeck-wiring.webp) |
+| The ESP32 sits beside the breadboard, leaving the rows free. | The OLEDs share power and ground. Each has its own clock and data wires. |
+
 ## Upload and run
 
 1. Install [ESP32 support for Arduino IDE](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html). Open **DevDeckSolo/DevDeckSolo.ino**. For a generic classic board select **ESP32 Dev Module**, the matching USB port and upload speed **115200**. The sketch uses the built-in Wire library. It defaults to SSD1306. Set the corresponding SH1106 flag for an SH1106 module.
@@ -51,6 +56,10 @@ With the monitor stopped, open Arduino Serial Monitor, select Newline and send `
 After the first launcher run, use `.venv/bin/python -m unittest discover -s tests` to test the Python monitor’s handshake, rate calculation, error handling and message format.
 
 ## Print the optional stand
+
+![CAD render of the proposed stand with sample readings on both screens](stand.webp)
+
+*The render shows a printable stand design. I tested the electronics on a breadboard with a MacBook. The stand has not been physically fit-tested.*
 
 Start with the [window gauge](print/DevDeck-test.stl). Hold its 23.6 × 13.6 mm opening over a lit display without pressing on the glass. Check that the full startup border is visible. Adjust the [OpenSCAD dimensions](print/DevDeck.scad) if needed. Print the [face](print/DevDeck-face.stl) and [base](print/DevDeck-base.stl) separately in millimetres, flat at 100% scale. The longer foot goes behind the face. Allow space for the headers and mount the boards by their edges.
 

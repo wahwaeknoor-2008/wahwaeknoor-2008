@@ -13,9 +13,11 @@ I'm **Eknoor**, a Computer Science co-op student at the University of Waterloo. 
 
 ## DevDeck · ESP32 desk monitor
 
+<a href="https://github.com/wahwaeknoor-2008/wahwaeknoor-2008/tree/main/DevDeck"><img src="./assets/devdeck/devdeck-displays.webp" width="620" alt="My working DevDeck prototype showing CPU, RAM and network traffic on two OLEDs."></a>
+
 I wired two OLED screens to one ESP32 so I can check my Mac’s CPU, memory and network traffic without switching windows. A Python script sends readings over USB once a second. The C++ firmware drives each screen on its own I2C bus.
 
-[Build DevDeck and get the source](https://github.com/wahwaeknoor-2008/wahwaeknoor-2008/tree/main/DevDeck) · [See the design](https://eknoorwadhwa.com/projects/devdeck.html)
+[Build DevDeck and get the source](https://github.com/wahwaeknoor-2008/wahwaeknoor-2008/tree/main/DevDeck) · [See the prototype](https://eknoorwadhwa.com/projects/devdeck.html)
 
 ## Pick a project
 
