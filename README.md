@@ -68,7 +68,7 @@ I've built sites for more than five local businesses, worked on Arduino sensor p
 
 <!-- contribution-days:start -->
 
-**186 contributions** from Dec 28, 2025 through Dec 27, 2026.
+**186 contributions** from Dec 28, 2025 through Dec 28, 2026.
 
 Expand a month to see every day. The bold number is the date and the number below it is the contribution count.
 
@@ -81,7 +81,7 @@ Expand a month to see every day. The bold number is the date and the number belo
 | **6**<br>3 | **7**<br>8 | **8**<br>0 | **9**<br>2 | **10**<br>4 | **11**<br>0 | **12**<br>0 |
 | **13**<br>0 | **14**<br>0 | **15**<br>0 | **16**<br>0 | **17**<br>3 | **18**<br>7 | **19**<br>0 |
 | **20**<br>0 | **21**<br>0 | **22**<br>0 | **23**<br>0 | **24**<br>0 | **25**<br>0 | **26**<br>0 |
-| **27**<br>0 |   |   |   |   |   |   |
+| **27**<br>0 | **28**<br>0 |   |   |   |   |   |
 
 </details>
 
