@@ -30,9 +30,10 @@ function parseCalendar(html) {
     days.push({ date, count });
   }
   days.sort((a, b) => a.date.localeCompare(b.date));
+  // GitHub shows 52 full weeks plus Sunday through today in the last column.
   if (
     days.length < 365 ||
-    days.length > 367 ||
+    days.length > 53 * 7 ||
     days.some(
       (d, i) =>
         i && Date.parse(d.date) - Date.parse(days[i - 1].date) !== 86400000,
