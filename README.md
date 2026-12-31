@@ -11,6 +11,14 @@ I'm **Eknoor**, a Computer Science co-op student at the University of Waterloo. 
 
 [GitHub activity](#contribution-record) · [Turn the 3D project dial](https://eknoor-project-dial.vercel.app/) · [Portfolio](https://eknoorwadhwa.com/) · [LinkedIn](https://www.linkedin.com/in/eknoor-wadhwa-a18661363) · [Email me](mailto:e4wadhwa@uwaterloo.ca)
 
+## Wayfar · AI trip planner
+
+<a href="https://wahwaeknoor-2008.github.io/AI-Trip-Planner/#planner"><img src="./assets/wayfar.webp" width="620" alt="Wayfar’s trip planner with departure airport, dates, budget and traveler controls beside a view of the Italian coast."></a>
+
+Try planning three days in Kyoto for two people flying from Toronto. Tell Wayfar you love gardens and food, then check the estimated costs and download the itinerary for your calendar. I used a small model in the browser to match interests with places and JavaScript to calculate the budget.
+
+[Try Wayfar](https://wahwaeknoor-2008.github.io/AI-Trip-Planner/) · [Source code](https://github.com/wahwaeknoor-2008/AI-Trip-Planner) · [See the Kyoto example](https://eknoorwadhwa.com/projects/wayfar.html)
+
 ## DevDeck · ESP32 desk monitor
 
 <a href="https://github.com/wahwaeknoor-2008/wahwaeknoor-2008/tree/main/DevDeck"><img src="./assets/devdeck/devdeck-displays.webp" width="620" alt="My working DevDeck prototype showing CPU, RAM and network traffic on two OLEDs."></a>
@@ -35,6 +43,7 @@ Each label opens its channel on the receiver. Click the orange dial to change pr
 <details>
 <summary><strong>Jump straight to a project or its source</strong></summary>
 
+- **Wayfar.** Turn a trip idea into a daily plan and a budget. [Try Wayfar](https://wahwaeknoor-2008.github.io/AI-Trip-Planner/) · [Source](https://github.com/wahwaeknoor-2008/AI-Trip-Planner)
 - **AURA.** Ask a study question, follow up, or settle into a focus session with a piano piece. [Open AURA](https://aura-student-companion.vercel.app/) · [Source](https://github.com/wahwaeknoor-2008/aura-student-companion)
 - **AirTouch.** Point to move the cursor and pinch to click. Hand tracking runs in the browser, and a local companion can drive the mouse on a Mac. [Try hand tracking](https://air-touch-alpha.vercel.app/) · [Source](https://github.com/wahwaeknoor-2008/AirTouch)
 - **Resumind.** Compare a résumé with a job posting, revise a bullet, and check the result. [Open the editor](https://resumind-jade-ten.vercel.app/) · [Source](https://github.com/wahwaeknoor-2008/AI-Resume-Reviewer)
@@ -45,7 +54,7 @@ Each label opens its channel on the receiver. Click the orange dial to change pr
 </details>
 
 <details>
-<summary><strong>Beyond these six repos</strong></summary>
+<summary><strong>More of my work</strong></summary>
 
 I've built sites for more than five local businesses, worked on Arduino sensor projects, and explored how an Android phone could carry a student pass with NFC. I also took part in the Berkeley × Waterloo OpenAI Gameathon and received Waterloo's President's Scholarship of Distinction.
 
